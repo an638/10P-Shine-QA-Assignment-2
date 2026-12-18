@@ -1,0 +1,33 @@
+Test Run,Test Case ID,Test Case Name,Section,Priority,Flags,Status,Executed By,Execution Date
+Online Book Store Test Execution Run 01,TC-1,Verify registration with valid details,User Registration,High,smoke,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-2,Verify registration with empty fields,User Registration,High,to_automate,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-3,Verify registration with an existing email,User Registration,Medium,to_automate,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-4,Verify login with valid credentials,User Login,High,smoke,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-5,Verify login with incorrect password,User Login,High,to_automate,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-6,Verify successful user logout,User Logout,High,smoke,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-7,Verify book catalog display,Browse Books,High,smoke,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-8,Verify book information in catalog,Browse Books,Medium,regression,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-9,Verify book details,View Book Details,High,smoke,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-10,Verify available book status,Book Availability,Medium,regression,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-11,Verify unavailable book status,Book Availability,High,to_automate,Failed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-12,Search book by title,Search by Title,High,smoke,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-13,Search book by author,Search by Author,Medium,regression,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-14,Search book by category,Search by Category,Medium,regression,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-15,Search for a non existing book,Invalid Book Search,Medium,to_automate,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-16,Add available book to cart,Add Books to Cart,High,smoke,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-17,Verify cart contents after adding a book,Add Books to Cart,Medium,regression,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-18,Remove book from cart,Remove Books from Cart,High,regression,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-19,View shopping cart,View Cart,High,smoke,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-20,Verify empty shopping cart,View Cart,Medium,regression,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-21,Enter valid delivery details,Delivery Details,High,smoke,Blocked,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-22,Submit checkout with missing delivery details,Delivery Details,High,to_automate,Blocked,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-23,Review order before placing it,Checkout Process,Medium,regression,Blocked,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-24,Verify order total calculation,Checkout Process,High,regression,Blocked,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-25,Place order successfully,Order Confirmation,High,smoke,Blocked,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-26,View order details after confirmation,Order Confirmation,High,regression,Blocked,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-27,Register with invalid email format,Invalid Registration,High,to_automate,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-28,Register with weak password,Invalid Registration,Medium,to_automate,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-29,Login with empty credentials,Invalid Login,High,to_automate,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-30,Search using special characters,Invalid Book Search,Medium,to_automate,Passed,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-31,Attempt to add unavailable book to cart,Unavailable Books,High,to_automate,Blocked,Muhammad Anas,2026-12-18
+Online Book Store Test Execution Run 01,TC-32,Attempt checkout with an empty cart,Unavailable Books,High,to_automate,Blocked,Muhammad Anas,2026-12-18

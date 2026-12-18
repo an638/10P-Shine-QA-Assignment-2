@@ -1,0 +1,849 @@
+{
+  "testRun": {
+    "id": 2052,
+    "name": "Online Book Store Test Execution Run 01",
+    "status": "completed",
+    "executionDate": "2026-12-18T16:20:20.323Z"
+  },
+  "executions": [
+    {
+      "id": "exec-0",
+      "testCaseId": 70288,
+      "testCaseNumber": 1,
+      "testCaseName": "Verify registration with valid details",
+      "sectionPaths": [
+        "User Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7205
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-1",
+      "testCaseId": 70292,
+      "testCaseNumber": 5,
+      "testCaseName": "Verify login with incorrect password",
+      "sectionPaths": [
+        "User Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7206
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-2",
+      "testCaseId": 70293,
+      "testCaseNumber": 6,
+      "testCaseName": "Verify successful user logout",
+      "sectionPaths": [
+        "User Logout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7207
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-3",
+      "testCaseId": 70296,
+      "testCaseNumber": 9,
+      "testCaseName": "Verify book details",
+      "sectionPaths": [
+        "View Book Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7209
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-4",
+      "testCaseId": 70301,
+      "testCaseNumber": 14,
+      "testCaseName": "Search book by category",
+      "sectionPaths": [
+        "Search by Category"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7213
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-5",
+      "testCaseId": 70302,
+      "testCaseNumber": 15,
+      "testCaseName": "Search for a non existing book",
+      "sectionPaths": [
+        "Invalid Book Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7224
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-6",
+      "testCaseId": 70306,
+      "testCaseNumber": 19,
+      "testCaseName": "View shopping cart",
+      "sectionPaths": [
+        "View Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7216
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-7",
+      "testCaseId": 70307,
+      "testCaseNumber": 20,
+      "testCaseName": "Verify empty shopping cart",
+      "sectionPaths": [
+        "View Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7216
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-8",
+      "testCaseId": 70311,
+      "testCaseNumber": 24,
+      "testCaseName": "Verify order total calculation",
+      "sectionPaths": [
+        "Checkout Process"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7218
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-9",
+      "testCaseId": 70312,
+      "testCaseNumber": 25,
+      "testCaseName": "Place order successfully",
+      "sectionPaths": [
+        "Order Confirmation"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7219
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-10",
+      "testCaseId": 70317,
+      "testCaseNumber": 29,
+      "testCaseName": "Login with empty credentials",
+      "sectionPaths": [
+        "Invalid Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7221
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-11",
+      "testCaseId": 70318,
+      "testCaseNumber": 30,
+      "testCaseName": "Search using special characters",
+      "sectionPaths": [
+        "Invalid Book Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7222
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-12",
+      "testCaseId": 70289,
+      "testCaseNumber": 2,
+      "testCaseName": "Verify registration with empty fields",
+      "sectionPaths": [
+        "User Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7205
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-13",
+      "testCaseId": 70294,
+      "testCaseNumber": 7,
+      "testCaseName": "Verify book catalog display",
+      "sectionPaths": [
+        "Browse Books"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7208
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-14",
+      "testCaseId": 70297,
+      "testCaseNumber": 10,
+      "testCaseName": "Verify available book status",
+      "sectionPaths": [
+        "Book Availability"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7210
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-15",
+      "testCaseId": 70300,
+      "testCaseNumber": 13,
+      "testCaseName": "Search book by author",
+      "sectionPaths": [
+        "Search by Author"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7212
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-16",
+      "testCaseId": 70305,
+      "testCaseNumber": 18,
+      "testCaseName": "Remove book from cart",
+      "sectionPaths": [
+        "Remove Books from Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7215
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-17",
+      "testCaseId": 70310,
+      "testCaseNumber": 23,
+      "testCaseName": "Review order before placing it",
+      "sectionPaths": [
+        "Checkout Process"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7218
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-18",
+      "testCaseId": 70316,
+      "testCaseNumber": 28,
+      "testCaseName": "Register with weak password",
+      "sectionPaths": [
+        "Invalid Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7220
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-19",
+      "testCaseId": 70290,
+      "testCaseNumber": 3,
+      "testCaseName": "Verify registration with an existing email",
+      "sectionPaths": [
+        "User Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7205
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-20",
+      "testCaseId": 70295,
+      "testCaseNumber": 8,
+      "testCaseName": "Verify book information in catalog",
+      "sectionPaths": [
+        "Browse Books"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7208
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-21",
+      "testCaseId": 70299,
+      "testCaseNumber": 12,
+      "testCaseName": "Search book by title",
+      "sectionPaths": [
+        "Search by Title"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7211
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-22",
+      "testCaseId": 70304,
+      "testCaseNumber": 17,
+      "testCaseName": "Verify cart contents after adding a book",
+      "sectionPaths": [
+        "Add Books to Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7214
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-23",
+      "testCaseId": 70309,
+      "testCaseNumber": 22,
+      "testCaseName": "Submit checkout with missing delivery details",
+      "sectionPaths": [
+        "Delivery Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7217
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-24",
+      "testCaseId": 70315,
+      "testCaseNumber": 27,
+      "testCaseName": "Register with invalid email format",
+      "sectionPaths": [
+        "Invalid Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7220
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-25",
+      "testCaseId": 70321,
+      "testCaseNumber": 32,
+      "testCaseName": "Attempt checkout with an empty cart",
+      "sectionPaths": [
+        "Unavailable Books"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7223
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-26",
+      "testCaseId": 70291,
+      "testCaseNumber": 4,
+      "testCaseName": "Verify login with valid credentials",
+      "sectionPaths": [
+        "User Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7206
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-27",
+      "testCaseId": 70298,
+      "testCaseNumber": 11,
+      "testCaseName": "Verify unavailable book status",
+      "sectionPaths": [
+        "Book Availability"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7210
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-28",
+      "testCaseId": 70303,
+      "testCaseNumber": 16,
+      "testCaseName": "Add available book to cart",
+      "sectionPaths": [
+        "Add Books to Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7214
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-29",
+      "testCaseId": 70308,
+      "testCaseNumber": 21,
+      "testCaseName": "Enter valid delivery details",
+      "sectionPaths": [
+        "Delivery Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7217
+      ],
+      "automationFlags": [
+        "smoke"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-30",
+      "testCaseId": 70313,
+      "testCaseNumber": 26,
+      "testCaseName": "View order details after confirmation",
+      "sectionPaths": [
+        "Order Confirmation"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7219
+      ],
+      "automationFlags": [
+        "regression"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-31",
+      "testCaseId": 70319,
+      "testCaseNumber": 31,
+      "testCaseName": "Attempt to add unavailable book to cart",
+      "sectionPaths": [
+        "Unavailable Books"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7223
+      ],
+      "automationFlags": [
+        "to_automate"
+      ],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 418,
+      "executedByName": "Muhammad Anas",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    }
+  ],
+  "summary": {
+    "total": 32,
+    "passed": 23,
+    "failed": 1,
+    "skipped": 0,
+    "duration": 0
+  }
+}
