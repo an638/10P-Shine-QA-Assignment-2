@@ -1,1 +1,0 @@
-# 10P-Shine-QA-Assignment-2
